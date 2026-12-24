@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>i8i9岁免费电视_儿童免费电视直播_适龄少儿电视观看入口</title>
+<meta name="description" content="i8i9岁免费电视专注8至9岁少儿免费电视内容，提供动画科普文化直播与家长守护家长陪伴观看的清晰指引。">
+<meta name="keywords" content="i8i9岁免费电视,儿童免费电视直播,适龄少儿电视">
+<meta name="theme-color" content="#1f5f8b">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#14425f;
+  --brand-light:#e6f2fa;
+  --accent:#f0a44b;
+  --ink:#22303c;
+  --muted:#5d6f7e;
+  --bg:#f6fafd;
+  --card:#ffffff;
+  --line:#d6e4ee;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,95,139,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1120px,92vw);margin:0 auto}
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.28rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand-dark);
+}
+.nav-list{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-list a{font-size:.96rem;color:var(--muted);font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent}
+.nav-list a:hover,.nav-list a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.hero{
+  background:linear-gradient(150deg,#eaf4fb 0%,#dcecf7 55%,#f3f8fc 100%);
+  padding:3rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.35rem);line-height:1.35;margin:.2rem 0 .9rem;color:var(--brand-dark)}
+.hero .eyebrow{display:inline-block;background:var(--brand);color:#fff;font-size:.82rem;padding:.2rem .7rem;border-radius:999px;letter-spacing:1px}
+.hero p.lead{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#fff}
+section{padding:2.8rem 0}
+.section-head{max-width:720px;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand-dark);margin:.1rem 0 .5rem}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+.tag{display:inline-block;font-size:.78rem;color:var(--brand);background:var(--brand-light);padding:.15rem .6rem;border-radius:999px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d5e8}
+.card h3{font-size:1.06rem;margin:.4rem 0 .5rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.media-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.media-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease}
+.media-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.media-item img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.media-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.media-body h3{margin:0;font-size:1.02rem;color:var(--brand-dark)}
+.media-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.meta{font-size:.8rem;color:var(--brand);font-weight:700}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.act{
+  border:1px solid var(--line);background:#f8fbfe;border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;color:var(--muted);cursor:pointer;transition:all .2s ease;display:inline-flex;align-items:center;gap:.35rem;
+}
+.act:hover{color:var(--brand);border-color:#b9d5e8}
+.act.liked{background:#fdeee0;color:#b9660f;border-color:#f3c79a}
+.act.saved{background:var(--brand-light);color:var(--brand-dark);border-color:#bcd9ec}
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--muted);cursor:pointer;transition:all .2s ease;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.6rem;margin-bottom:1.1rem;flex-wrap:wrap}
+.search-wrap input{
+  flex:1 1 220px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,139,.14)}
+.search-hint{font-size:.85rem;color:var(--muted);margin:0 0 .9rem}
+.qna{display:grid;gap:.75rem}
+.qna-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qna-btn{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qna-btn::after{content:"＋";color:var(--brand);font-weight:700}
+.qna-item.open .qna-btn::after{content:"－"}
+.qna-panel{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem}
+.qna-item.open .qna-panel{display:block}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.6rem;
+}
+.step h3{margin:.2rem 0 .45rem;font-size:1rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-top:1.4rem}
+.stat{background:var(--brand);color:#fff;border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat strong{display:block;font-size:1.55rem;line-height:1.2}
+.stat span{font-size:.85rem;opacity:.9}
+footer.site-footer{background:#12374f;color:#cfe3f0;padding:2.4rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{font-size:1rem;color:#fff;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#bcd6e6}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#dcecf7}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#9dc0d6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12374f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.note{background:#fff8ec;border-left:4px solid var(--accent);padding:1rem 1.2rem;border-radius:10px;color:#6b543a;font-size:.9rem;margin-top:1.2rem}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    gap:0;padding:.4rem 5vw 1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex}
+  .nav-list li{width:100%;border-bottom:1px solid var(--line)}
+  .nav-list li:last-child{border-bottom:none}
+  .nav-list a{display:block;padding:.8rem 0;font-size:1rem}
+  section{padding:2.1rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding:2.1rem 0}
+  .btn{width:100%;text-align:center}
+  .btn-row{gap:.6rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .logo{font-size:1.1rem}
+  .stat strong{font-size:1.3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top">i8i9岁免费<span>电视</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <ul class="nav-list" id="navList">
+      <li><a href="#intro">节目概览</a></li>
+      <li><a href="#channels">推荐内容</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#safety">家长守护</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">8—9岁少儿专区</span>
+        <h1>i8i9岁免费电视，让8至9岁孩子看得安心又好懂</h1>
+        <p class="lead">我们围绕八到九岁孩子的认知节奏整理内容：动画故事、科学小实验、自然纪录片、儿童音乐与校园短片逐一标注适龄标签。打开就能看，无需复杂注册；家长端提供观看时长提醒与内容分级说明，让免费电视也能有清晰边界。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#channels">查看推荐内容</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="家长陪同8至9岁孩子在家中客厅观看适龄电视节目" width="900" height="600" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">节目概览</span>
+        <h2>适合8至9岁的免费电视，价值在“可理解、可讨论”</h2>
+        <p>八到九岁的孩子已能理解连续情节和简单因果关系，正是从片段式观看过渡到整集观看的阶段。本专区按主题把免费电视内容重新归拢，减少无意义的自动推荐，把选择权交回家中。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>动画与童话</h3>
+          <p>每集10至15分钟的短动画，完整讲述一个故事，画面明度适中，人物关系简单，适合孩子自主理解并复述。i8i9岁免费电视对动画类内容标注了字幕语种与对话密度。</p>
+        </article>
+        <article class="card">
+          <h3>科学小实验</h3>
+          <p>用杯子、水、纸片演示浮力、折射与气流，孩子能在家复现。每段结束后给出观察提问，鼓励把电视当作动手起点，而不是唯一答案。</p>
+        </article>
+        <article class="card">
+          <h3>自然与动物</h3>
+          <p>自然类纪录片剪辑版，保留清晰的动物行为片段与生态环境介绍，语气平缓，不使用惊悚配乐，便于低龄观众理解生命与季节的规律。</p>
+        </article>
+        <article class="card">
+          <h3>儿童音乐与律动</h3>
+          <p>儿歌、节奏游戏与简单舞蹈，配合画面提示的拍手点，帮助孩子在屏幕前有节制地活动身体，单段时长控制在五分钟左右。</p>
+        </article>
+        <article class="card">
+          <h3>校园与生活情景</h3>
+          <p>围绕入学、同伴交往、失物招领等日常场景的短片，提供可迁移的沟通方式，适合亲子一起看完后再聊两句。</p>
+        </article>
+        <article class="card">
+          <h3>文化与传统</h3>
+          <p>节气、汉字起源、民间乐器等主题的轻量解说，语速适中，配合字幕，是适龄少儿电视内容中较有沉淀的部分。</p>
+        </article>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="countTotal">6</strong><span>主题分类</span></div>
+        <div class="stat"><strong>10—15</strong><span>单集时长（分钟）</span></div>
+        <div class="stat"><strong>8—9</strong><span>核心适龄区间</span></div>
+        <div class="stat"><strong>0</strong><span>会员强制付费入口</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="channels">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">推荐内容</span>
+        <h2>本周免费电视推荐：可按主题筛选，也可直接搜索</h2>
+        <p>下方内容均属适龄少儿电视范畴。使用主题筛选器或搜索框，可实时过滤卡片；点击点赞与收藏，状态会保留在当前页面。</p>
+      </div>
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="搜索节目名称，如：动物、实验、儿歌" aria-label="搜索推荐节目">
+        <button class="chip" id="clearSearch" type="button">清空</button>
+      </div>
+      <p class="search-hint" id="searchHint">当前显示全部 6 条推荐，输入关键词可实时筛选。</p>
+      <div class="filters" id="filters" role="group" aria-label="主题筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="动画" type="button">动画</button>
+        <button class="chip" data-cat="科学" type="button">科学</button>
+        <button class="chip" data-cat="自然" type="button">自然</button>
+        <button class="chip" data-cat="音乐" type="button">音乐</button>
+        <button class="chip" data-cat="生活" type="button">生活</button>
+        <button class="chip" data-cat="文化" type="button">文化</button>
+      </div>
+      <div class="media-list" id="mediaList">
+        <article class="media-item" data-cat="动画" data-name="小狐狸的雨天来信 动画童话">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=600&q=70" alt="儿童观看小狐狸雨天来信动画故事" loading="lazy" width="600" height="338">
+          <div class="media-body">
+            <span class="meta">动画 · 12分钟</span>
+            <h3>小狐狸的雨天来信</h3>
+            <p>一封被雨水打湿的信，让孩子跟着小狐狸学会把事情做完再讲故事。</p>
+            <div class="actions">
+              <button class="act like" type="button">♡ 点赞 <span class="num">128</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-item" data-cat="科学" data-name="一杯水的折射实验 科学实验">
+          <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=70" alt="孩子在家做一杯水的折射科学小实验" loading="lazy" width="600" height="338">
+          <div class="media-body">
+            <span class="meta">科学 · 10分钟</span>
+            <h3>一杯水的折射实验</h3>
+            <p>观察筷子在水杯里“折断”，再用一句话解释光的路线。</p>
+            <div class="actions">
+              <button class="act like" type="button">♡ 点赞 <span class="num">96</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-item" data-cat="自然" data-name="候鸟与节气 自然纪录片">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=70" alt="林间候鸟与节气变化的自然纪录片画面" loading="lazy" width="600" height="338">
+          <div class="media-body">
+            <span class="meta">自然 · 15分钟</span>
+            <h3>候鸟与节气</h3>
+            <p>从秋季迁徙讲到冬小麦，画面安静，适合睡前亲子共看。</p>
+            <div class="actions">
+              <button class="act like" type="button">♡ 点赞 <span class="num">74</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-item" data-cat="音乐" data-name="拍手歌与四拍律动 儿童音乐">
+          <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=600&q=70" alt="8至9岁孩子在客厅跟随儿童音乐律动" loading="lazy" width="600" height="338">
+          <div class="media-body">
+            <span class="meta">音乐 · 6分钟</span>
+            <h3>拍手歌与四拍律动</h3>
+            <p>跟着画面提示的节拍做动作，五分钟后自然收尾，不拖沓。</p>
+            <div class="actions">
+              <button class="act like" type="button">♡ 点赞 <span class="num">61</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-item" data-cat="生活" data-name="第一次整理书包 校园生活">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=70" alt="小学生整理书包与课本的校园生活短片" loading="lazy" width="600" height="338">
+          <div class="media-body">
+            <span class="meta">生活 · 9分钟</span>
+            <h3>第一次整理书包</h3>
+            <p>按课程表摆放课本，用完放回原位，看完就能照着做一遍。</p>
+            <div class="actions">
+              <button class="act like" type="button">♡ 点赞 <span class="num">52</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-item" data-cat="文化" data-name="汉字里的一个春天 文化解说">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="汉字与节气的文化解说画面配自然风景" loading="lazy" width="600" height="338">
+          <div class="media-body">
+            <span class="meta">文化 · 13分钟</span>
+            <h3>汉字里的一个春天</h3>
+            <p>用三个字讲清季节变化，语速平稳，字幕清晰可读。</p>
+            <div class="actions">
+              <button class="act like" type="button">♡ 点赞 <span class="num">47</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="search-hint" id="emptyHint" hidden>没有找到匹配的节目，换个关键词试试，例如“科学”“动物”。</p>
+      <div class="note">提示：页面内的推荐内容仅作主题说明与展示，实际节目单以各播出平台当日排期为准。</div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">观看指南</span>
+        <h2>把i8i9岁免费电视用得舒服的四步</h2>
+        <p>免费电视本身不是问题，问题在于打开之后没有边界。下面这套流程，是我们建议的日常观看方式。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定时长，再开屏幕</h3>
+          <p>八到九岁孩子单次观看建议控制在20至30分钟。开播前先约定结束点，比中途喊停更容易接受。</p>
+        </div>
+        <div class="step">
+          <h3>按主题而不是按推荐</h3>
+          <p>主动选一类内容，例如自然或科学，避免被算法连续推送带离原本的计划。</p>
+        </div>
+        <div class="step">
+          <h3>看完留一个问题</h3>
+          <p>让孩子用两句话复述刚才看到的事情，能讲清楚，才说明内容真正被理解。</p>
+        </div>
+        <div class="step">
+          <h3>结束后马上换场景</h3>
+          <p>关掉电视后安排一次动手活动，比如画一张图或做一次小实验，让屏幕内容落地。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">家长守护</span>
+        <h2>适龄少儿电视的三个筛选标准</h2>
+        <p>面对大量免费电视资源，家长最需要的不是更多选择，而是能快速判断的标准。以下三点可在数分钟内完成核对。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>语速与字幕</h3>
+          <p>八到九岁孩子对连续解说有耐心，但对过快语速和无字幕内容容易放弃。优先选择语速平稳、有中文字幕的内容。</p>
+        </article>
+        <article class="card">
+          <h3>情节是否完整</h3>
+          <p>整集讲完一个故事，优于连续三集停在悬念处。情节完整的内容更适合作为日常观看主体。</p>
+        </article>
+        <article class="card">
+          <h3>是否有可扩展动作</h3>
+          <p>看后能画、能搭、能做实验的内容，留存时间更长。纯娱乐向的短片可以作为点缀，但不宜成为主要部分。</p>
+        </article>
+      </div>
+      <div class="note">家长端建议：为观看设备开启青少年模式，关闭自动连播，并为免费电视类应用单独设置使用时段。</div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于i8i9岁免费电视的常见疑问</h2>
+        <p>点击问题即可展开回答，帮助家长快速判断是否适合自家孩子。</p>
+      </div>
+      <div class="qna" id="qna">
+        <div class="qna-item">
+          <button class="qna-btn" type="button">为什么专门区分8至9岁这一段？</button>
+          <div class="qna-panel">八到九岁处在能听懂连续情节、但注意力仍需保护的阶段。内容过长容易走神，画面变化过快又难以消化，因此单集时长与画面节奏都需要单独考虑。这个区间的适龄少儿电视资源，也更适合作为家庭共看的基础。</div>
+        </div>
+        <div class="qna-item">
+          <button class="qna-btn" type="button">免费电视是否需要注册账号？</button>
+          <div class="qna-panel">本页面不要求注册。实际观看时，各平台政策不同，有些内容需要登录才能保存观看记录。建议家长使用自有的家庭账号统一管理，避免让孩子单独注册和绑定支付方式。</div>
+        </div>
+        <div class="qna-item">
+          <button class="qna-btn" type="button">每天看多久比较合适？</button>
+          <div class="qna-panel">普遍建议累计不超过一小时，并分成一到两段完成。可安排在学习之后、晚饭之前，避免睡前一小时还处于屏幕亮光中，这有助于维持稳定的入睡节奏。</div>
+        </div>
+        <div class="qna-item">
+          <button class="qna-btn" type="button">搜索框里的“科学”“自然”能精确过滤吗？</button>
+          <div class="qna-panel">可以。页面中的搜索框会实时匹配节目标题与分类标签，主题按钮也可单独筛选。两者可以叠加使用，输入关键词后仍能再点主题缩小范围。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>i8i9岁免费电视</h3>
+        <p>面向8至9岁少儿的免费电视内容指引与家长守护参考。我们关注适龄少儿电视的节奏、语速与情节完整性，让每一次打开屏幕都更有意义。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">节目概览</a></li>
+          <li><a href="#channels">推荐内容</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#safety">家长守护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容原则</h3>
+        <ul>
+          <li>单集时长控制在15分钟内</li>
+          <li>字幕清晰、语速平稳</li>
+          <li>不设自动连播</li>
+          <li>家长可随时核对内容标签</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 i8i9岁免费电视 · 适龄少儿电视内容指引</span>
+      <span>关键词：i8i9岁免费电视 / 儿童免费电视直播</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navList.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  var searchInput=document.getElementById('searchInput');
+  var clearBtn=document.getElementById('clearSearch');
+  var searchHint=document.getElementById('searchHint');
+  var emptyHint=document.getElementById('emptyHint');
+  var filters=document.getElementById('filters');
+  var items=Array.prototype.slice.call(document.querySelectorAll('.media-item'));
+  var activeCat='all';
+
+  function apply(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(el){
+      var matchCat=(activeCat==='all')||el.dataset.cat===activeCat;
+      var matchQ=!q||el.dataset.name.toLowerCase().indexOf(q)>-1;
+      var ok=matchCat&&matchQ;
+      el.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    searchHint.textContent='当前显示 '+shown+' 条推荐'+(q?'（关键词：'+q+'）':'')+'。';
+    emptyHint.hidden=shown!==0;
+  }
+
+  searchInput.addEventListener('input',apply);
+  clearBtn.addEventListener('click',function(){searchInput.value='';searchInput.focus();apply();});
+
+  filters.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn||btn.id==='clearSearch')return;
+    activeCat=btn.dataset.cat;
+    Array.prototype.forEach.call(filters.querySelectorAll('.chip'),function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    apply();
+  });
+
+  document.getElementById('mediaList').addEventListener('click',function(e){
+    var btn=e.target.closest('.act');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var num=btn.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');num.textContent=n-1;btn.firstChild.nodeValue='♡ 点赞 ';
+      }else{
+        btn.classList.add('liked');num.textContent=n+1;btn.firstChild.nodeValue='♥ 已赞 ';
+      }
+    }else if(btn.classList.contains('save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');btn.textContent='☆ 收藏';showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');btn.textContent='★ 已收藏';showToast('已加入我的收藏');
+      }
+    }
+  });
+
+  document.getElementById('qna').addEventListener('click',function(e){
+    var btn=e.target.closest('.qna-btn');
+    if(!btn)return;
+    var item=btn.parentElement;
+    var open=item.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  apply();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"i8i9岁免费电视",
+  "url":"https://www.i8i9-free-tv.example/",
+  "description":"面向8至9岁少儿的免费电视内容指引，提供适龄少儿电视推荐、观看指南与家长守护参考。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"i8i9岁免费电视内容指引"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.i8i9-free-tv.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
